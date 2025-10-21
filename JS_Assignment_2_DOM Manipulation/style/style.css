@@ -1,0 +1,36 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 70vh;
+}
+
+form {
+    width: 500px;
+    border: 1px solid black;
+    border-radius: 8px;
+}
+
+body.bg-dark {
+    background-color: darkgray;
+    color: white;
+}
+
+ul.items {
+    list-style-type: none;
+    padding: 0;
+    color: black;
+}
+
+ul.items li {
+    padding: 5px;
+    background-color: #f4f4f4;
+    margin-bottom: 5px;
+    border: 1px solid #ddd;
+}
+
+ form .btn.clicked {
+    background-color: rgb(42, 153, 8);
+    color: white;
+    border: 1px solid rgb(42, 153, 8);
+}
